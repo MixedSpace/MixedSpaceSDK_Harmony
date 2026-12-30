@@ -1,6 +1,6 @@
 # 华为鸿蒙环境配置
 
-本文适用于使用 MixedSpace Harmony SDK 2.0.3 接入支持华为 AR Engine 的鸿蒙手机和平板。开始前，请先阅读[《开发环境搭建》](https://mixedspace.yuque.com/org-wiki-mixedspace-uztekg/lv82og/3e504713cc72074906c80adbcc0717e5)。鸿蒙工程使用团结引擎 1.8.0（2022.3.62t2），并安装对应编辑器的 OpenHarmony 构建模块；渲染管线使用 Built-in。
+本文适用于使用 MixedSpace Harmony SDK 2.0.4 接入支持华为 AR Engine 的鸿蒙手机和平板。开始前，请先阅读[《开发环境搭建》](https://mixedspace.yuque.com/org-wiki-mixedspace-uztekg/lv82og/3e504713cc72074906c80adbcc0717e5)。鸿蒙工程使用团结引擎 1.8.0（2022.3.62t2），并安装对应编辑器的 OpenHarmony 构建模块；渲染管线使用 Built-in。
 
 ## 1. 导入鸿蒙示例
 
@@ -37,7 +37,7 @@ API 14 是当前包的工程配置基线；实际设备还需具备对应 AR Eng
 
 ## 3. 打开示例并检查设备适配器
 
-点击设置窗口的 **打开示例场景**，或在 **Project → Assets → Samples → MixedSpace Harmony SDK → 2.0.3 → HarmonyAdapter → Scenes** 中打开 `SampleScene.unity`。
+点击设置窗口的 **打开示例场景**，或在 **Project → Assets → Samples → MixedSpace Harmony SDK → 2.0.4 → HarmonyAdapter → Scenes** 中打开 `SampleScene.unity`。
 
 在 **Hierarchy** 选中 `MixedSpaceSDK`，确认 Inspector 中的 **Platform Adapter** 指向 `Platform Adapters/HarmonyosSupport` 对象上的 **AREnginePlatformSupport** 组件，并确认 **Run Plan**、**Application Binding** 引用有效。保留 SDK 上的 **MixedSpaceHarmonyBootstrap** 组件及其 SDK 引用。
 
